@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "664409916200",
+    "project_id": "rakthavahini-2f0c8",
+    "storage_bucket": "rakthavahini-2f0c8.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:664409916200:android:bf10b544f03cb50295061d",
+        "android_client_info": {
+          "package_name": "com.example.rakthavahini"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAzn-KbMBabbCH7imNvhZctq5ntCU5VEGg"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
